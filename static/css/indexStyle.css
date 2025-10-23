@@ -1,0 +1,124 @@
+body{
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    display: flex;
+    flex-direction: column;
+    height : 100vh;
+    position: relative;
+    background-image: linear-gradient(to left, rgb(44, 41, 41), black);
+    overflow: hidden;
+}
+
+
+.container{
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+    flex : 1;
+    justify-content: space-between;
+    margin-top: 1%;
+}
+
+.container img{
+    height: 75vh;
+    max-width: 45%;
+}
+
+.intro{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    margin-top: auto;
+    margin-bottom: auto;
+    height: 45%;
+    padding-left: 5%;
+    color: white;
+}
+
+.intro h1{
+    font-weight: bold;
+    font-size: 4vw;    
+}
+
+.intro h4{
+    font-size: 2vw;
+}
+
+.intro h5{
+    font-size: 2vw;
+}
+
+.intro h4::before{
+    content: "\2014";
+    color: orange;
+    padding-right: 2%;
+}
+
+.intro button{
+    width: 20%;
+    margin-top: 5%;
+    border-radius: 10em;
+    padding: 1% 1%;
+    font-size: small;
+    font-weight: bold;
+    background-image: linear-gradient(to left, orange , rgb(233, 195, 124));
+    color: white;
+    border: none;
+}
+
+.footer{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    margin-top: 1%;
+    margin-bottom: 1%;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.socialMedia{
+    margin-right: 1%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    margin-top: auto;
+    margin-bottom: auto;
+}
+
+.socialMedia a{
+    margin-right: 8%;
+}
+
+.socialMedia a img{
+    width: 80%;
+}
+
+
+.phoneNumber{
+    font-size: 90%;
+    font-weight: 700;
+    color: aliceblue;
+    margin-right: 1%;
+    border: 1px solid aliceblue ;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    padding: 1%;
+    margin-top: auto;
+    margin-bottom: auto;
+}
+
+.emailAddress{
+    font-size: 90%;
+    color: aliceblue;
+    font-weight: 700;
+    border: 1px solid aliceblue ;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    padding: 1%;
+    margin-top: auto;
+    margin-bottom: auto;
+}
+
+
+
+

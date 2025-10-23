@@ -1,0 +1,45 @@
+{% extends 'base.html' %}
+
+{% block title %}Home Page{% endblock %}
+
+{% block extra_css %}
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/indexStyle.css') }}">
+{% endblock %}
+
+{% block content %}
+    <div class = "container">
+        <div class = "intro">
+            <h5>Hello, My Name Is</h5>  
+            <h1>Fateme Tayebi Salar</h1>
+            <h4> A Creative Freelancer & Full Stack Developer</h4>
+            <a href="{{ url_for('about') }}">
+                <button>KNOW MORE</button>    
+            </a>
+            
+        </div>
+        <img src = "../static/images/Fateme Tayebi Salar.png" alt = "Fateme Tayebi Salar" >
+    </div>
+    <div class="footer">
+        <div class="socialMedia">
+            <a href="#">
+                <img src="../static/images/linkedin.png" alt="Logo">
+            </a>
+            <a href="#">
+                <img src="../static/images/instagram.png" alt="Logo">
+            </a>
+            <a href="#">
+                <img src="../static/images/whatsapp.png"  alt="Logo">
+            </a>
+            <a href="#">
+                <img src="../static/images/facebook.png" alt="Logo">
+            </a>
+        </div>
+        <p class="phoneNumber">
+            (+98)912-1231234
+        </p>
+        <p class="emailAddress">
+            fatemehtayebisalar@gmail.com
+        </p>
+    </div>
+{% endblock %}
+

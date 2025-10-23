@@ -1,0 +1,131 @@
+{% extends 'base.html' %}
+
+{% block title %}About Us{% endblock %}
+
+{% block extra_css %}
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/aboutStyle.css') }}">
+{% endblock %}
+
+{% block content %}
+    <div class = "container">
+        <div><img class = "cover" src = "../static/images/Fateme Tayebi Salar.png"></div>
+        <div class = "about">
+            <div class = "title">
+                <p class = "firstLine">ABOUT ME</p>
+                <p class = "mainTitle">Who Am I</p>
+            </div>
+            <div class = "info">
+                <div class = "text">
+                    <p>Hi, I'm Fateme Tayebi Salar, a Computer Engineering graduate with a strong foundation in programming and web development.
+                        I’ve created projects like Bavak, an online platform for counseling and psychology.<br>
+                        I’m passionate about leveraging my skills to drive technological innovation and thrive in dynamic environments.
+                        I’m eager to collaborate on meaningful projects and contribute to a team where I can grow and make an impact.
+                </p>
+                </div>
+                <div class = "sItems">
+                    <div class = "itemsRow">
+                        <span class = "service">
+                            <span class = "serviceTitle">JavaScript</span>
+                            <span>
+                                <span class="fa fa-star checked"></span>
+                                <span class="fa fa-star checked"></span>
+                                <span class="fa fa-star checked"></span>
+                                <span class="fa fa-star checked"></span>
+                                <span class="fa fa-star"></span>
+                            </span>
+                        </span>
+                        <span class = "service">
+                            <span class = "serviceTitle">React</span>
+                            <span>
+                                <span class="fa fa-star checked"></span>
+                                <span class="fa fa-star checked"></span>
+                                <span class="fa fa-star checked"></span>
+                                <span class="fa fa-star checked"></span>
+                                <span class="fa fa-star"></span>
+                            </span>
+                            
+                        </span>
+                        <span class = "service">
+                            <span class = "serviceTitle">Node.js</span>
+                            <span>
+                                <span class="fa fa-star checked"></span>
+                                <span class="fa fa-star checked"></span>
+                                <span class="fa fa-star checked"></span>
+                                <span class="fa fa-star checked"></span>
+                                <span class="fa fa-star"></span>
+                            </span>
+                        </span>
+                            
+                    </div>
+                    <div class = "itemsRow"> 
+                        <span class = "service">
+                            <span class = "serviceTitle">Python</span>
+                            <span>
+                                <span class="fa fa-star checked"></span>
+                                <span class="fa fa-star checked"></span>
+                                <span class="fa fa-star checked"></span>
+                                <span class="fa fa-star checked"></span>
+                                <span class="fa fa-star"></span>
+                            </span>
+                        </span>
+                        <span class = "service">
+                            <span class = "serviceTitle">C/C++</span>
+                            <span>
+                                <span class="fa fa-star checked"></span>
+                                <span class="fa fa-star checked"></span>
+                                <span class="fa fa-star checked"></span>
+                                <span class="fa fa-star"></span>
+                                <span class="fa fa-star"></span>
+                            </span>
+                        </span>
+                        <span class = "service">
+                            <span class = "serviceTitle">HTML/CSS</span>
+                            <span>
+                                <span class="fa fa-star checked"></span>
+                                <span class="fa fa-star checked"></span>
+                                <span class="fa fa-star checked"></span>
+                                <span class="fa fa-star"></span>
+                                <span class="fa fa-star"></span>
+                            </span>
+                        </span>
+                    </div>
+                    <div class = "itemsRow">
+                        <span class = "service">
+                            <span class = "serviceTitle">APIs and HTTP Requests</span>
+                            <span>
+                                <span class="fa fa-star checked"></span>
+                                <span class="fa fa-star checked"></span>
+                                <span class="fa fa-star checked"></span>
+                                <span class="fa fa-star checked"></span>
+                                <span class="fa fa-star "></span>
+                            </span>
+                        </span>
+                        <span class = "service">
+                            <span class = "serviceTitle">Database Management</span>
+                            <span>
+                                <span class="fa fa-star checked"></span>
+                                <span class="fa fa-star checked"></span>
+                                <span class="fa fa-star checked"></span>
+                                <span class="fa fa-star"></span>
+                                <span class="fa fa-star"></span>
+                            </span>
+                        </span>
+                        <span class = "service">
+                            <span class = "serviceTitle">Git/GitHub</span>
+                            <span>
+                                <span class="fa fa-star checked"></span>
+                                <span class="fa fa-star checked"></span>
+                                <span class="fa fa-star checked"></span>
+                                <span class="fa fa-star checked"></span>
+                                <span class="fa fa-star"></span>
+                            </span>
+                        </span>
+                    </div>
+                </div>
+                <a href="./Images/Fateme Tayebi Salar.png" download="GFG">
+                    <button type="button">DOWNLOAD CV</button>
+                </a>
+            </div>
+        </div>
+    </div>
+{% endblock %}

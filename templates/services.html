@@ -1,0 +1,63 @@
+{% extends 'base.html' %}
+
+{% block title %}Services{% endblock %}
+
+{% block extra_css %}
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/servicesStyle.css') }}">
+{% endblock %}
+
+{% block content %}
+    <div class = "container">
+        <span class = "header">
+            MY SERVICES
+        </span>
+        <span class = "title">
+            What Can I Do?
+        </span>
+        <div class = "items">
+            <div class = "itemsRow">
+                <div class = "item">
+                    <img class = "itemImg" src = "../static/images/FullStack.png" alt = "Full Stack Development">
+                    <span class = "itemTitle">Full Stack Development</span>
+                    <span class = "itemDesc">
+                        Build and maintain both front-end and back-end components of web applications using
+                        technologies like React, Node.js, and MongoDB.
+                    </span>
+                </div>
+                <div class = "item">
+                    <img class = "itemImg" src = "../static/images/api.png" alt = "API Development">
+                    <span class = "itemTitle">API Development and Integration</span>
+                    <span class = "itemDesc">Create and integrate REST APIs to enable seamless communication
+                        between different software components and services.</span>
+                </div>
+                <div class = "item">
+                    <img class = "itemImg" src = "../static/images/database.png" alt = "Database Design">
+                    <span class = "itemTitle">Database Design and Management</span>
+                    <span class = "itemDesc">Design, implement, and manage both SQL and NoSQL databases
+                        to ensure efficient data storage and retrieval.</span>
+                </div>
+            </div>
+            <div class = "itemsRow">
+                <div class = "item">
+                    <img class = "itemImg" src = "../static/images/development.png" alt = "Web Application Development">
+                    <span class = "itemTitle">Web Application Development</span>
+                    <span class = "itemDesc">Develop responsive and interactive web applications with a focus on
+                        user experience and modern web technologies.</span>
+                </div>
+                <div class = "item">
+                    <img class = "itemImg" src = "../static/images/custom.png" alt = "Custom Software Solutions">
+                    <span class = "itemTitle">Custom Software Solutions</span>
+                    <span class = "itemDesc">Create tailored software solutions to meet specific business needs,
+                        leveraging your programming skills in languages like Java and Python.</span>
+                </div>
+                <div class = "item">
+                    <img class = "itemImg" src = "../static/images/consultant.png" alt = "Technical Consulting">
+                    <span class = "itemTitle">Technical Consulting</span>
+                    <span class = "itemDesc">Provide expert advice on tech stack choices, system design,
+                        and best practices to help businesses achieve their technology goals.</span>
+                </div>
+            </div>
+        </div>
+
+    </div>
+{% endblock %}
